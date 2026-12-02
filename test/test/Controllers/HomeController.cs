@@ -18,11 +18,18 @@ namespace TEST.Controllers
 
         public IActionResult Barcelona()
         {
-            ViewData["Title"] = "Hedrix Bryan Barcelona";
-            ViewData["BodyClass"] = "portfolio-page";
-            ViewData["ContainerClass"] = "portfolio-container";
 
-            return View("BARCELONA");
+            StudentModel student = new StudentModel();
+            student.ID = 5201314;
+            student.FirstName = "Hedrix Bryan";
+            student.MiddleName = "Espiritu";
+            student.LastName = "Barcelona";
+            student.Address = "Burgos, Rodriguez, Rizal";
+
+            ViewBag.WelcomeMessage = "MEMBER 1";
+            ViewData["Quote"] = "Shet Shet Nakita Ako";
+
+            return View(student);
         }
         public IActionResult Harvey()
         {
