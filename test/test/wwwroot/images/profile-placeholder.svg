@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640" width="640" height="640" role="img" aria-labelledby="portraitTitle portraitDesc">
+  <title id="portraitTitle">Portrait placeholder</title>
+  <desc id="portraitDesc">A square monogram placeholder for Hedrix Bryan Barcelona's profile photo.</desc>
+  <rect width="640" height="640" fill="#eaf2fc" />
+  <text x="320" y="350" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="200" fill="#0d1f3c">HB<tspan fill="#1f4fd1">.</tspan></text>
+  <text x="320" y="420" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="14" letter-spacing="5" fill="#5b6f86">PORTRAIT PLACEHOLDER</text>
+</svg>
