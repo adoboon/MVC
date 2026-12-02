@@ -1,149 +1,165 @@
-﻿@model TEST.Models.StudentModel;
-
 @{
-    ViewData["Title"] = "Member Profile";
+    ViewData["Title"] = "Hedrix Bryan Barcelona";
+    const string emailAddress = "hedrixbryanbarcelona@gmail.com";
+    const string githubUrl = "https://github.com/drix033";
+    const string linkedinUrl = "https://www.linkedin.com/in/hedrixbryanbarcelona/";
 }
 
-<style>
-    body {
-        background-color: #f4f6f9;
-        font-family: Arial, sans-serif;
-    }
+<div class="hero-band">
+<section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+        <div>
+            <p class="eyebrow">Computer Science <span aria-hidden="true">·</span> PUP Sta. Mesa</p>
+            <h1 id="hero-title">Hedrix Bryan<br /><em>Barcelona<span class="accent">.</span></em></h1>
+        </div>
 
-    .profile-card {
-        max-width: 420px;
-        margin: 60px auto;
-        background: white;
-        border: 1px solid #ddd;
-        border-radius: 12px;
-        overflow: hidden;
-        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
-    }
-
-    .profile-header {
-        background-color: #294c60;
-        color: white;
-        padding: 25px;
-        text-align: center;
-    }
-
-    .avatar {
-        width: 80px;
-        height: 80px;
-        margin: 0 auto 12px;
-        border-radius: 50%;
-        background-color: #d9e7ed;
-        color: #294c60;
-        font-size: 32px;
-        font-weight: bold;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        border: 3px solid white;
-    }
-
-    .profile-header h2 {
-        margin: 8px 0;
-        font-size: 23px;
-    }
-
-    .profile-header p {
-        margin: 5px;
-        color: #bde3e3;
-    }
-
-    .profile-info {
-        padding: 22px;
-    }
-
-    .info-row {
-        padding: 12px 0;
-        border-bottom: 1px solid #eee;
-    }
-
-    .info-row:last-child {
-        border-bottom: none;
-    }
-
-    .label {
-        color: #777;
-        font-size: 12px;
-        text-transform: uppercase;
-        margin-bottom: 5px;
-    }
-
-    .value {
-        color: #333;
-        font-size: 16px;
-    }
-
-    .quote {
-        background-color: #edf3f6;
-        padding: 15px;
-        margin-top: 18px;
-        border-left: 4px solid #294c60;
-        color: #294c60;
-        font-style: italic;
-        font-weight: bold;
-        border-radius: 4px;
-    }
-
-    .profile-footer {
-        text-align: center;
-        padding: 12px;
-        background-color: #fafafa;
-        color: #888;
-        font-size: 12px;
-    }
-</style>
-
-<div class="profile-card">
-
-    <div class="profile-header">
-        <div class="avatar">HB</div>
-
-        <p>@ViewBag.WelcomeMessage</p>
-
-        <h2>@Model.FirstName @Model.MiddleName @Model.LastName</h2>
-
-        <p>Student Profile</p>
+        <div class="hero-bottom">
+            <p class="hero-tagline">Always learning,<br />constantly evolving.</p>
+            <div class="hero-copy">
+                <p class="hero-blurb">
+                    I'm a Computer Science student at the Polytechnic University of the Philippines,
+                    interested in software development and building solutions to real-world problems.
+                </p>
+                <div class="hero-actions">
+                    <a class="btn btn-primary" href="#contact">Get in touch <span aria-hidden="true">↗</span></a>
+                    <a class="btn btn-ghost" href="#about">More about me <span aria-hidden="true">↓</span></a>
+                </div>
+            </div>
+        </div>
     </div>
 
-    <div class="profile-info">
-
-        <div class="info-row">
-            <div class="label">Student ID</div>
-            <div class="value">@Model.ID</div>
-        </div>
-
-        <div class="info-row">
-            <div class="label">First Name</div>
-            <div class="value">@Model.FirstName</div>
-        </div>
-
-        <div class="info-row">
-            <div class="label">Middle Name</div>
-            <div class="value">@Model.MiddleName</div>
-        </div>
-
-        <div class="info-row">
-            <div class="label">Last Name</div>
-            <div class="value">@Model.LastName</div>
-        </div>
-
-        <div class="info-row">
-            <div class="label">Address</div>
-            <div class="value">@Model.Address</div>
-        </div>
-
-        <div class="quote">
-            "@ViewData["Quote"]"
-        </div>
-
-    </div>
-
-    <div class="profile-footer">
-        MEMBER PROFILE • MVC ASSIGNMENT
-    </div>
-
+    <a class="hero-scroll" href="#about">Scroll to explore</a>
+</section>
 </div>
+
+<section class="section" id="about" aria-labelledby="about-title">
+    <div class="section-head" data-reveal>
+        <span class="section-num" aria-hidden="true">01</span>
+        <h2 id="about-title">About</h2>
+    </div>
+
+    <div class="about-grid">
+        <figure class="portrait" data-reveal>
+            <img src="~/images/profile-placeholder.svg"
+                 alt="Portrait of Hedrix Bryan Barcelona"
+                 width="640"
+                 height="640"
+                 loading="lazy"
+                 decoding="async"
+                 asp-append-version="true" />
+        </figure>
+        <div class="about-content">
+            <p class="about-lead" data-reveal>
+                I'm a Computer Science student with an interest in software development,
+                technology, and building solutions to real-world problems.
+            </p>
+            <div class="about-copy" data-reveal>
+                <p>
+                    I enjoy learning new things, exploring different ideas, and challenging myself
+                    to grow both personally and professionally. I'm adaptable, open-minded, and
+                    always looking for opportunities to improve my skills and turn ideas into
+                    something meaningful.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <dl class="fact-list" data-reveal>
+        <div>
+            <dt>Studying</dt>
+            <dd>BS Computer Science</dd>
+        </div>
+        <div>
+            <dt>University</dt>
+            <dd>PUP Sta. Mesa</dd>
+        </div>
+        <div>
+            <dt>Focus</dt>
+            <dd>Software development</dd>
+        </div>
+    </dl>
+</section>
+
+<section class="section" id="interests" aria-labelledby="interests-title">
+    <div class="section-head" data-reveal>
+        <span class="section-num" aria-hidden="true">02</span>
+        <h2 id="interests-title">Interests</h2>
+    </div>
+
+    <ul class="interest-list" data-reveal>
+        <li>
+            <span class="interest-num" aria-hidden="true">01</span>
+            <h3>Fitness</h3>
+            <p>Staying active and building consistency.</p>
+        </li>
+        <li>
+            <span class="interest-num" aria-hidden="true">02</span>
+            <h3>Video games</h3>
+            <p>Unwinding with a good game.</p>
+        </li>
+        <li>
+            <span class="interest-num" aria-hidden="true">03</span>
+            <h3>Volleyball</h3>
+            <p>A team sport I enjoy playing.</p>
+        </li>
+        <li>
+            <span class="interest-num" aria-hidden="true">04</span>
+            <h3>Travelling</h3>
+            <p>Exploring new places when I can.</p>
+        </li>
+        <li>
+            <span class="interest-num" aria-hidden="true">05</span>
+            <h3>Movies</h3>
+            <p>Horror, romcom, sci-fi, and adventure.</p>
+        </li>
+    </ul>
+</section>
+
+<section class="section" id="education" aria-labelledby="education-title">
+    <div class="section-head" data-reveal>
+        <span class="section-num" aria-hidden="true">03</span>
+        <h2 id="education-title">Education</h2>
+    </div>
+
+    <div class="education-row" data-reveal>
+        <p class="edu-status">Current</p>
+        <div class="edu-main">
+            <h3>Polytechnic University of the Philippines</h3>
+            <p>Sta. Mesa Campus</p>
+        </div>
+        <p class="edu-degree">Bachelor of Science in Computer Science</p>
+    </div>
+</section>
+
+<section class="section contact" id="contact" aria-labelledby="contact-title">
+    <div class="section-head" data-reveal>
+        <span class="section-num" aria-hidden="true">04</span>
+        <h2 id="contact-title">Contact</h2>
+    </div>
+
+    <div class="contact-grid" data-reveal>
+        <h3 class="contact-title">Have a question<br />or an idea?<br /><em>Let's talk.</em></h3>
+
+        <div class="contact-links">
+            <a class="contact-email" href="mailto:@emailAddress">
+                @emailAddress <span aria-hidden="true">↗</span>
+            </a>
+            <ul class="social-list">
+                <li>
+                    <a href="@githubUrl" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+                </li>
+                <li>
+                    <a href="@linkedinUrl" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+@section Styles {
+    <link rel="stylesheet" href="~/css/portfolio.css" asp-append-version="true" />
+}
+
+@section Scripts {
+    <script src="~/js/portfolio.js" asp-append-version="true"></script>
+}
